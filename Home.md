@@ -63,7 +63,7 @@ P.S.
 
 
 ## 在混淆类名时，代码一定要有先后顺序：
-```
+```php
 interface i {
     function init($a, $b);
 }
@@ -76,7 +76,7 @@ class ii implements i {
 }
 ```
 
-```
+```php
 namespace a{
     class b{
     }
@@ -88,7 +88,7 @@ namespace a{
 ```
 
 ## 使用注释语法加密字符串（支持字符串+数字）：
-```
+```php
    //格式：/*<encode>*/要二次混淆的内容/*</encode>*/
    $a = /*<encode>*/"明文数据1"/*</encode>*/;
    echo /*<encode>*/2/*</encode>*/;
@@ -98,7 +98,7 @@ namespace a{
 
 
 ## 使用注释语法去除代码：
-```
+```php
    echo 1;
    /*<hide>*/
    echo 2;
@@ -111,7 +111,7 @@ namespace a{
 
 
 #### 使用事例：
-```
+```php
 <?php
 require './vendor/autoload.php';
 
